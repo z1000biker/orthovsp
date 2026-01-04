@@ -1,4 +1,12 @@
 # Ortho VSP – Backend Systems Foundation
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-backend-success)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0%2B-red)
+![SQLite](https://img.shields.io/badge/SQLite-persistence-lightgrey)
+![Status](https://img.shields.io/badge/status-Phase%201%20Complete-green)
+![Architecture](https://img.shields.io/badge/architecture-backend--first-blueviolet)
+![License](https://img.shields.io/badge/license-MIT-brightgreen)
+
 
 A backend-first engineering project focused on **domain modeling, data integrity,
 and phased architecture design** for complex, high-reliability applications.
